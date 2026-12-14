@@ -12,6 +12,7 @@ load_dotenv()
 
 app = FastAPI(title="Hamza Codes AI", version="1.0.0")
 STATIC_DIR = Path(__file__).parent / "static"
+STATIC_DIR.mkdir(parents=True, exist_ok=True)
 
 class ChatMessage(BaseModel):
     role: Literal["user", "assistant"]
